@@ -1,6 +1,6 @@
 LINTools was specifically designed with the ability to analyse trajectory data of protein-ligand interactions, giving time resolved information about the interactions and better insight into dynamic processes. 
 
-The usage with trajectory file or files is very similar to the usage with a [single coordinate file](https://github.com/bigginlab/lintools/wiki/Usage-with-a-single-coordinate-file). Without any extra [options](https://github.com/bigginlan/lintools/wiki/Description-of-available-options) taken into account, the analysis can be done with
+The usage with trajectory file or files is very similar to the usage with a [single coordinate file](https://github.com/bigginlab/lintools/wiki/Usage-with-a-single-coordinate-file). Without any extra [options](https://github.com/bigginlab/lintools/wiki/Description-of-available-options) taken into account, the analysis can be done with
 
 
     lintools -t coordinate_file -x traj_file  -o my_output
