@@ -36,6 +36,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
 === LINTools from source ===
 
 If you like more control over what you are building, you can build it from the source.
+
     cd /home/my_software/   #go to a directory where you want to install lintools
     git clone https://github.com/ldomic/lintools.git
     cd lintools
