@@ -1,4 +1,10 @@
 
 Welcome to the lintools wiki!
 
-LINTools displays the dynamic interactions between protein residues and ligand atoms. Although it has been possible to analyse ligand binding sites by looking at static data from molecular docking, the dynamics of these interactions are not represented. LINTools is an attempt to fill this void and display the ligand binding sites as dynamic entities rather than fixed points in time.
+LINTools displays the dynamic interactions between protein residues and ligand atoms in the form a convenient 2D plot that summarizes the time-dependent interactions obtained by analysis of one or more trajectory files.
+
+A particularly useful feature is the generation of so-called "clock" plots which allow the % interaction time to be visualised as ring per trajectory.  The following is an example of such a plot that is derived from the analysis of 5 independent trajectories:-
+
+[[/images/example_clocks.png |example diagram]]
+
+The interaction is principally done on proximity (so one has an idea of what residues in the binding pocket are interacting with the ligand).  The presence of hydrogen bonds that exists for more than a certain amount of time is indicated by a dashed line. 
