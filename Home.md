@@ -1,4 +1,4 @@
-[[/images/lintools-logo.png |Lintools logo]]
+[[/images/lintools-logo-small.png |Lintools logo]]
 Welcome to the lintools wiki!
 
 LINTools displays the dynamic interactions between protein residues and ligand atoms in the form a convenient 2D plot that summarizes the time-dependent interactions obtained by analysis of one or more trajectory files.
