@@ -24,7 +24,7 @@ The trickiest one to install is rdkit. Generally, the best way to install it, is
 
     conda install -y -n my-rdkit-env matplotlib geos shapely scipy numpy pip nose cython git
     source activate my-rdkit-env
-    pip install MDAnalysis mdtraj
+    pip install MDAnalysis==0.16.1 mdtraj==1.8.0 pyyaml
 
 
     #For Mac (OSX)
